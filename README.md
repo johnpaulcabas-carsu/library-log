@@ -8,5 +8,5 @@ A Laravel web application for managing a school library's book catalog and track
 ## Setup Instructions
 1. Clone the repository:
    ```bash
-   git clone <your-github-repo-url>
+   git clone [https://github.com/johnpaulcabas-carsu/library-log.git](https://github.com/johnpaulcabas-carsu/library-log.git)
    cd library-log
